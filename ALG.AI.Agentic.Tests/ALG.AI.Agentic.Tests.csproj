@@ -1,0 +1,63 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="appsettings.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <!-- Spec 0013 AC27: the out-of-scope prompt set the rules and the PII detector are tested against. -->
+  <ItemGroup>
+    <None Update="Data\out-of-scope-prompts.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Caching.Abstractions" Version="10.0.11" />
+    <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="10.0.11" />
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.11" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.11" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />
+    <PackageReference Include="xunit" Version="2.5.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.5.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MCPClient\MCPClient.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <!--
+    MCPClient's appsettings*.json (which hold real configuration) flow into this output through the
+    ProjectReference. Keep them out, so the only appsettings file here is this project's own
+    appsettings.json. Private=false is not the fix: it would drop MCPClient.dll as well.
+  -->
+  <Target Name="ExcludeMCPClientAppSettingsFromOutput" AfterTargets="GetCopyToOutputDirectoryItems">
+    <ItemGroup>
+      <_MCPClientAppSettings Include="$(MSBuildThisFileDirectory)..\MCPClient\appsettings*.json" />
+      <_SourceItemsToCopyToOutputDirectory Remove="@(_MCPClientAppSettings->'%(FullPath)')" />
+      <_SourceItemsToCopyToOutputDirectoryAlways Remove="@(_MCPClientAppSettings->'%(FullPath)')" />
+      <_SourceItemsToCopyToOutputDirectoryIfDifferent Remove="@(_MCPClientAppSettings->'%(FullPath)')" />
+      <AllItemsFullPathWithTargetPath Remove="@(_MCPClientAppSettings->'%(FullPath)')" />
+    </ItemGroup>
+  </Target>
+
+</Project>

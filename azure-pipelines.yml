@@ -1,0 +1,81 @@
+# Azure pipeline
+name: $(MajorVersion).$(MinorVersion).$(Build)$(rev:.r)
+ 
+trigger:
+  - develop
+  - release*
+ 
+resources:
+  repositories:
+     - repository: helpers
+       type: git
+       name: 'Artificial Intelligence/Template-Library'
+ 
+variables:
+- group: AlgAIVariableGroup
+ 
+parameters:
+- name: applicationName
+  default: 'aichatassistantclient'
+- name: buildnumber
+  default: $(Build.BuildNumber)
+- name: sourceDirectory
+  default: $(Build.SourcesDirectory)
+ 
+jobs:
+- job: Build
+  pool:
+    name: devnonpci-windows2022
+ 
+  steps:
+  - template: algaigetbranchType.yml@helpers
+ 
+  - template: algaigetversion.yml@helpers
+    parameters:
+      buildnumber: ${{ parameters.buildnumber }}
+      applicationName: algaiapiclient
+ 
+  - task: AdvancedSecurity-Codeql-Init@1
+    inputs:
+      languages: "csharp"
+ 
+  - template: algaidotnetbuild.yml@helpers
+    parameters:
+      sourceDirectory: ${{ parameters.sourceDirectory }}
+  
+  - task: AdvancedSecurity-Dependency-Scanning@1
+ 
+  - task: AdvancedSecurity-Codeql-Analyze@1
+ 
+  - template: algaizipbuildfiles.yml@helpers
+    parameters:
+      applicationName: ${{ parameters.applicationName }}
+      version: $(version)
+      rootbuildfilespath: './app/publish/MCPClient/'
+ 
+  - template: algaizipfilesveracode.yml@helpers
+    parameters:
+      zipFileName: 'algaichatassistantclientapi-veracodescan-$(version).zip'
+      includePaths: './app/publish/MCPClient/'
+      zipFolderName: 'algaichatassistantclientapi-veracodescan'
+ 
+  - template: algaiveracodescan.yml@helpers
+    parameters:
+      appProfile: 'ALG_AI_Chat_Assistant_Client_API'
+      zipFilePath: '$(Build.ArtifactStagingDirectory)/algaichatassistantclientapi-veracodescan-$(version).zip'
+      version: '$(build.buildNumber)'
+      serviceConnection: 'Veracode'
+      
+  - template: algaipushtoartifactrepo.yml@helpers
+    parameters:
+      artifactrepo: 'synapse-ai/algaiapiclient/$(artifactfeed)/'
+      buildfilespath: './app/publish/MCPClient/*.zip'
+      buildnumber: $(version)
+      
+  - template: algaicreateazurerepostag.yml@helpers
+    parameters:
+      version: $(version)
+      targetRepoName: AI.Chat.Assistant.Client.API
+      azureorginizationname: Trisept-Solutions
+      azureprojectname: Artificial%20Intelligence
+      algaiazurepattoken: $(azuredevopspat)

@@ -1,0 +1,24 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/ALG.AI.Agentic.Tests/bin
+/ALG.AI.Agentic.Tests/obj
+/ALG.AI.Agentic.Core/bin
+/ALG.AI.Agentic.Core/obj
+/ALG.AI.MCPServer.API/bin
+/ALG.AI.MCPServer.API/obj
+*.user
+/MCPClient/bin
+/MCPClient/obj
+/ModelDataService/bin
+/ModelDataService/obj
+*.md
+/.claude
+/.github/scripts
+/.ml-specs
+/ALG.AI.Agentic.Tests/Data/out-of-scope-prompts.json
+/docs
+*.gitattributes
+*.log

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ALG.AI.Agentic.Core/ALG.AI.Agentic.Core.csproj" Id="e568bb8c-cbdd-4c18-b222-c674c874f024" />
+  <Project Path="ALG.AI.Agentic.Tests/ALG.AI.Agentic.Tests.csproj" Id="0868b168-f370-4124-9c17-7b7e1d4944c2" />
+  <Project Path="MCPClient/MCPClient.csproj" />
+</Solution>

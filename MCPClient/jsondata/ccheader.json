@@ -1,0 +1,610 @@
+{
+  "status": 200,
+  "errorMessage": "",
+  "data": [
+    {
+      "type": "destinations",
+      "align": "left",
+      "name": "Destinations",
+      "order": 1,
+      "link": "",
+      "maincontent": [
+        {
+          "sectionname": "Destinations",
+          "sectionlink": "",
+          "order": 1,
+          "sectioncontent": [
+            {
+              "name": "Cancun",
+              "link": "https://www.cheapcaribbean.com/destinations/cancun/",
+              "style": "normal",
+              "order": 1,
+              "subcontent": []
+            },
+
+            {
+              "name": "Rivera Maya",
+              "link": "https://www.cheapcaribbean.com/destinations/mexico/riviera-maya/",
+              "style": "normal",
+              "order": 2,
+              "subcontent": []
+            },
+            {
+              "name": "Punta Cana",
+              "link": "https://www.cheapcaribbean.com/destinations/punta-cana/",
+              "style": "normal",
+              "order": 3,
+              "subcontent": []
+            },
+            {
+              "name": "Jamaica",
+              "link": "https://www.cheapcaribbean.com/destinations/jamaica/",
+              "style": "normal",
+              "order": 4,
+              "subcontent": []
+            },
+            {
+              "name": "Puerto Vallarta",
+              "link": "https://www.cheapcaribbean.com/destinations/mexico/puerto-vallarta/",
+              "style": "normal",
+              "order": 5,
+              "subcontent": []
+            },
+            {
+              "name": "Los Cabos",
+              "link": "https://www.cheapcaribbean.com/destinations/mexico/los-cabos/",
+              "style": "normal",
+              "order": 6,
+              "subcontent": []
+            },
+            {
+              "name": "Cozumel",
+              "link": "https://www.cheapcaribbean.com/destinations/mexico/cozumel/",
+              "style": "normal",
+              "order": 7,
+              "subcontent": []
+            },
+            {
+              "name": "Aruba",
+              "link": "https://www.cheapcaribbean.com/destinations/aruba/",
+              "style": "normal",
+              "order": 8,
+              "subcontent": []
+            },
+            {
+              "name": "Tulum",
+              "link": "https://www.cheapcaribbean.com/destinations/mexico/tulum/",
+              "style": "normal",
+              "order": 9,
+              "subcontent": []
+            },
+            {
+              "name": "Bahamas",
+              "link": "https://www.cheapcaribbean.com/destinations/bahamas/",
+              "style": "normal",
+              "order": 10,
+              "subcontent": []
+            },
+            {
+              "name": "Costa Rica",
+              "link": "https://www.cheapcaribbean.com/destinations/costa-rica/",
+              "style": "normal",
+              "order": 11,
+              "subcontent": []
+            },
+            {
+              "name": "Puerto Rico",
+              "link": "https://www.cheapcaribbean.com/destinations/puerto-rico/",
+              "style": "normal",
+              "order": 12,
+              "subcontent": []
+            },
+            {
+              "name": "St. Martin",
+              "link": "https://www.cheapcaribbean.com/destinations/st-maarten-st-martin/",
+              "style": "normal",
+              "order": 13,
+              "subcontent": []
+            },
+            {
+              "name": "Hawaii",
+              "link": "https://www.cheapcaribbean.com/destinations/hawaii/",
+              "style": "normal",
+              "order": 14,
+              "subcontent": []
+            },
+            {
+              "name": "Florida",
+              "link": "https://www.cheapcaribbean.com/destinations/florida-beaches/",
+              "style": "normal",
+              "order": 15,
+              "subcontent": [
+
+              ]
+            },
+            {
+              "name": "Antigua",
+              "link": "https://www.cheapcaribbean.com/destinations/antigua/",
+              "style": "normal",
+              "order": 16,
+              "subcontent": []
+            },
+            {
+              "name": "Cayman Islands",
+              "link": "https://www.cheapcaribbean.com/destinations/cayman-islands/",
+              "style": "normal",
+              "order": 17,
+              "subcontent": []
+            },
+            {
+              "name": "Curacao",
+              "link": "https://www.cheapcaribbean.com/destinations/curacao/",
+              "style": "normal",
+              "order": 18,
+              "subcontent": []
+            },
+            {
+              "name": "Turks & Ciacos",
+              "link": "https://www.cheapcaribbean.com/destinations/turks-and-caicos/",
+              "style": "normal",
+              "order": 19,
+              "subcontent": []
+            },
+            {
+              "name": "U.S. Virgin Islands",
+              "link": "ttps://www.cheapcaribbean.com/destinations/usvi/",
+              "style": "normal",
+              "order": 20,
+              "subcontent": []
+            },
+            {
+              "name": "St. Lucia",
+              "link": "https://www.cheapcaribbean.com/destinations/st-lucia/",
+              "style": "normal",
+              "order": 21,
+              "subcontent": []
+            }
+
+          ]
+        }
+      ],
+      "footercontent": [
+        {
+          "name": "VIEW ALL DESTINATIONS",
+          "link": "https://www.cheapcaribbean.com/destinations/",
+          "style": "normal",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "type": "deals",
+      "align": "left",
+      "name": "Deals",
+      "order": 2,
+      "link": "",
+      "maincontent": [
+        {
+          "sectionname": "Travel Deals",
+          "sectionlink": "",
+          "order": 1,
+          "sectioncontent": [
+            {
+              "name": "All-Inclusive Packages",
+              "link": "https://www.cheapcaribbean.com/deals/all-inclusive-vacation-packages/",
+              "style": "normal",
+              "order": 1,
+              "subcontent": []
+            },
+            {
+              "name": "All-Inclusive Resorts",
+              "link": "https://www.cheapcaribbean.com/deals/all-inclusive-resorts/",
+              "style": "normal",
+              "order": 2,
+              "subcontent": []
+            },
+
+            {
+              "name": "Cheap Vacation Packages",
+              "link": "https://www.cheapcaribbean.com/deals/vacation-packages/",
+              "style": "normal",
+              "order": 3,
+              "subcontent": []
+            },
+            {
+              "name": "Deals & Promotion Codes",
+              "link": "https://www.cheapcaribbean.com/deals/promo-codes-and-travel-coupons/",
+              "style": "normal",
+              "order": 4,
+              "subcontent": []
+            },
+
+            {
+              "name": "Military Discounts",
+              "link": "https://www.cheapcaribbean.com/heroes/waves4warriors-club/",
+              "style": "normal",
+              "order": 5,
+              "subcontent": []
+            },
+            {
+              "name": "First Responder Discounts",
+              "link": "https://www.cheapcaribbean.com/heroes/rescue2relax-club/",
+              "style": "normal",
+              "order": 6,
+              "subcontent": []
+            },
+            {
+              "name": "Teacher Discounts",
+              "link": "https://www.cheapcaribbean.com/heroes/beach4teach-club/",
+              "style": "normal",
+              "order": 7,
+              "subcontent": []
+            },
+            {
+              "name": "Helathcare Worker Discounts",
+              "link": "https://www.cheapcaribbean.com/heroes/err-club/",
+              "style": "normal",
+              "order": 8,
+              "subcontent": []
+            }
+
+
+          ]
+        },
+        {
+          "sectionname": "Deals by Destination",
+          "sectionlink": "",
+          "order": 2,
+          "sectioncontent": [
+            {
+              "name": "Cancun All-Inclusive",
+              "link": "https://www.cheapcaribbean.com/deals/cancun-all-inclusive/",
+              "style": "normal",
+              "order": 1,
+              "subcontent": []
+            },
+            {
+              "name": "Punta Cana All-Inclusive",
+              "link": "https://www.cheapcaribbean.com/deals/punta-cana-all-inclusive/",
+              "style": "normal",
+              "order": 2,
+              "subcontent": []
+            },
+            {
+              "name": "Jamaica All-Inclusive",
+              "link": "https://www.cheapcaribbean.com/deals/jamaica-all-inclusive/",
+              "style": "normal",
+              "order": 3,
+              "subcontent": []
+            },
+            {
+              "name": "Mexico All-Inclusive",
+              "link": "https://www.cheapcaribbean.com/destinations/mexico/",
+              "style": "normal",
+              "order": 4,
+              "subcontent": []
+            },
+            {
+              "name": "Dominican Republic All-Inclusive",
+              "link": "https://www.cheapcaribbean.com/destinations/dominican-republic/",
+              "style": "normal",
+              "order": 5,
+              "subcontent": []
+            },
+            {
+              "name": "Puerto Vallarta All-Inclusive",
+              "link": "https://www.cheapcaribbean.com/destinations/mexico/",
+              "style": "normal",
+              "order": 6,
+              "subcontent": []
+            },
+            {
+              "name": "Los Cabos All-Inclusive",
+              "link": "https://www.cheapcaribbean.com/deals/los-cabos-all-inclusive/",
+              "style": "normal",
+              "order": 7,
+              "subcontent": []
+            },
+            {
+              "name": "Bahamas",
+              "link": "https://www.cheapcaribbean.com/deals/bahamas-all-inclusive/",
+              "style": "normal",
+              "order": 8,
+              "subcontent": []
+            },
+            {
+              "name": "Aruba",
+              "link": "https://www.cheapcaribbean.com/deals/aruba-all-inclusive/",
+              "style": "normal",
+              "order": 9,
+              "subcontent": []
+            }
+          ]
+        },
+        {
+          "sectionname": "Deals by Interest",
+          "sectionlink": "",
+          "order": 3,
+          "sectioncontent": [
+            {
+              "name": "Adults-Only All-Inclusive Vacations",
+              "link": "https://www.cheapcaribbean.com/deals/adults-only-hotels-and-resorts/",
+              "style": "normal",
+              "order": 1,
+              "subcontent": []
+            },
+            {
+              "name": "Family-Friendly All-Inclusive Vacations",
+              "link": "https://www.cheapcaribbean.com/deals/family-friendly-vacations/",
+              "style": "normal",
+              "order": 2,
+              "subcontent": []
+            },
+            {
+              "name": "Golf Vacations",
+              "link": "https://www.cheapcaribbean.com/deals/golf-vacations/",
+              "style": "normal",
+              "order": 3,
+              "subcontent": []
+            },
+            {
+              "name": "Luxury Vacations",
+              "link": "https://www.cheapcaribbean.com/deals/luxury-hotels/",
+              "style": "normal",
+              "order": 4,
+              "subcontent": []
+            },
+            {
+              "name": "Romantic Vacations",
+              "link": "https://www.cheapcaribbean.com/deals/romantic-vacations/",
+              "style": "normal",
+              "order": 5,
+              "subcontent": []
+            },
+            {
+              "name": "Spa & Wellness Vacations",
+              "link": "https://www.cheapcaribbean.com/deals/spa-and-wellness-vacations/",
+              "style": "normal",
+              "order": 6,
+              "subcontent": []
+            }
+          ]
+        }
+      ],
+      "footercontent": [
+        {
+          "name": "View all deals",
+          "link": "https://www.cheapcaribbean.com/deals/",
+          "style": "normal",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "type": "resorts",
+      "align": "left",
+      "name": "Resorts",
+      "order": 3,
+      "link": "",
+      "maincontent": [
+        {
+          "sectionname": "FEATURED RESORT BRANDS",
+          "sectionlink": "",
+          "order": 1,
+          "sectioncontent": [
+            {
+              "name": "Breathless",
+              "link": "https://www.cheapcaribbean.com/deals/brand/breathless-resorts-deals/",
+              "style": "normal",
+              "order": 1,
+              "subcontent": []
+            },
+            {
+              "name": "Dreams",
+              "link": "https://www.cheapcaribbean.com/deals/brand/dreams-resorts-and-spas/",
+              "style": "normal",
+              "order": 2,
+              "subcontent": []
+            },
+            {
+              "name": "Secrets",
+              "link": "https://www.cheapcaribbean.com/deals/brand/secrets-resorts-and-spas/",
+              "style": "normal",
+              "order": 3,
+              "subcontent": []
+            },
+            {
+              "name": "Sunscape",
+              "link": "https://www.cheapcaribbean.com/deals/brand/sunscape-resorts/",
+              "style": "normal",
+              "order": 4,
+              "subcontent": []
+            },
+            {
+              "name": "Bahia Principe",
+              "link": "https://www.cheapcaribbean.com/deals/brand/bahia-principe-resorts/",
+              "style": "normal",
+              "order": 5,
+              "subcontent": []
+            },
+            {
+              "name": "RIU",
+              "link": "https://www.cheapcaribbean.com/deals/brand/riu/",
+              "style": "normal",
+              "order": 6,
+              "subcontent": []
+            },
+            {
+              "name": "Royalton",
+              "link": "https://www.cheapcaribbean.com/deals/brand/royalton/",
+              "style": "normal",
+              "order": 7,
+              "subcontent": []
+            },
+            {
+              "name": "Oasis",
+              "link": "https://www.cheapcaribbean.com/deals/brand/oasis-resorts-and-hotels/",
+              "style": "normal",
+              "order": 8,
+              "subcontent": []
+            },
+            {
+              "name": "Zoetry",
+              "link": "https://www.cheapcaribbean.com/deals/brand/zoetry-wellness-and-spa-resorts/",
+              "style": "normal",
+              "order": 9,
+              "subcontent": []
+            },
+            {
+              "name": "Iberostar",
+              "link": "https://www.cheapcaribbean.com/deals/brand/iberostar-resorts/",
+              "style": "normal",
+              "order": 10,
+              "subcontent": []
+            },
+            {
+              "name": "Xcaret",
+              "link": "https://www.cheapcaribbean.com/deals/brand/xcaret-hotels/",
+              "style": "normal",
+              "order": 11,
+              "subcontent": []
+            },
+            {
+              "name": "Valentin",
+              "link": "https://www.cheapcaribbean.com/resorts/valentin-imperial-riviera-maya-all-inclusive/",
+              "style": "normal",
+              "order": 12,
+              "subcontent": []
+            },
+            {
+              "name": "Melia",
+              "link": "https://www.cheapcaribbean.com/deals/brand/melia-hotels-and-resorts/",
+              "style": "normal",
+              "order": 13,
+              "subcontent": []
+            },
+            {
+              "name": "Paradisus",
+              "link": "https://www.cheapcaribbean.com/deals/brand/paradisus-by-melia/",
+              "style": "normal",
+              "order": 14,
+              "subcontent": []
+            },
+            {
+              "name": "Ocean",
+              "link": "https://www.cheapcaribbean.com/deals/brand/ocean-hotels/",
+              "style": "normal",
+              "order": 15,
+              "subcontent": []
+            },
+            {
+              "name": "Palladium",
+              "link": "https://www.cheapcaribbean.com/deals/brand/palladium-resorts/",
+              "style": "normal",
+              "order": 16,
+              "subcontent": []
+            },
+            {
+              "name": "Hyatt",
+              "link": "https://www.cheapcaribbean.com/deals/brand/hyatt-resorts/",
+              "style": "normal",
+              "order": 17,
+              "subcontent": []
+            },
+            {
+              "name": "Marriott",
+              "link": "https://www.cheapcaribbean.com/deals/brand/marriott-hotels-and-resorts/",
+              "style": "normal",
+              "order": 18,
+              "subcontent": []
+            },
+            {
+              "name": "Hilton",
+              "link": "https://www.cheapcaribbean.com/deals/brand/hilton-resorts/",
+              "style": "normal",
+              "order": 19,
+              "subcontent": []
+            }
+
+          ]
+        }
+
+      ],
+      "footercontent": [
+        {
+          "name": "VIEW ALL RESORTS",
+          "link": "https://www.cheapcaribbean.com/deals/brands/",
+          "style": "normal",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "type": "cruises",
+      "align": "right",
+      "name": "Cruises",
+      "style": "normal",
+      "order": 4,
+      "link": "https://cruises.cheapcaribbean.com/?utm_medium=partner_site_topnav&utm_source=chpcb-cheapcaribbean.com&utm_campaign=202509&utm_content=referral",
+      "maincontent": [],
+      "footercontent": []
+    },
+    {
+      "type": "findmytrip",
+      "align": "right",
+      "name": "Find My Trip",
+
+      "order": 5,
+      "link": "https://booking.cheapcaribbean.com/reservations/retrieve",
+      "maincontent": [],
+      "footercontent": []
+    },
+    {
+      "type": "gethelp",
+      "align": "right",
+      "name": "Help",
+      "order": 6,
+      "link": "",
+      "maincontent": [
+        {
+          "sectionname": "Help",
+          "sectionlink": "",
+          "order": 1,
+          "sectioncontent": [
+            {
+              "name": "Chat with an Agent",
+              "link": "#",
+              "style": "normal",
+              "order": 1,
+              "subcontent": []
+            },
+            {
+              "name": "Check Travel Credits",
+              "link": "https://www.cheapcaribbean.com/travel-credits/",
+              "style": "normal",
+              "order": 2,
+              "subcontent": []
+            },
+            {
+              "name": "Contact Customer Support",
+              "link": "https://www.cheapcaribbean.com/contact/",
+              "style": "normal",
+              "order": 3,
+              "subcontent": []
+            },
+            {
+              "name": "Call us at (800) 915-2322",
+              "link": "tel:8009152322",
+              "style": "normal",
+              "order": 4,
+              "subcontent": []
+            }
+          ]
+        }
+
+      ],
+      "footercontent": []
+    }
+
+  ]
+}
